@@ -1,0 +1,7 @@
+{
+  "prompt": "your complete final prompt, verbatim — include any negative prompts, style weights, or model parameters",
+  "model": "Midjourney v6.1",
+  "dataset_name": "Global Suicide Rates by Country (2000–2021)",
+  "dataset_url": "https://www.kaggle.com/datasets/...your-link...",
+  "insight": "In many countries, men die by suicide at a rate several times higher than women."
+}
